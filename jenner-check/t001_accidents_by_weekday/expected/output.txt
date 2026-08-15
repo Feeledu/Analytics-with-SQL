@@ -1,0 +1,25 @@
+Weekday    No_of_accidents  Total_Mild_Injuries  Total_Serious_injuries
+---------  ---------------  -------------------  ----------------------
+Monday                   6                   13                       2
+Friday                   6                   24                       9
+Saturday                 4                   10                       3
+Sunday                   2                    3                       1
+Tuesday                  1                    2                       0
+Wednesday                1                    3                       0
+Month      No_of_accidents  Total_Mild_Injuries  Total_Serious_injuries
+---------  ---------------  -------------------  ----------------------
+January                  3                    9                       1
+February                 2                    6                       2
+March                    2                    3                       1
+June                     2                    7                       3
+September                2                    3                       0
+October                  2                    8                       3
+November                 2                    5                       1
+April                    1                    6                       3
+May                      1                    2                       0
+July                     1                    2                       0
+August                   1                    3                       1
+December                 1                    1                       0
+Weekday  Most_Serious_injuries
+-------  ---------------------
+Friday                       9

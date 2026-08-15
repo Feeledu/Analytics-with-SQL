@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_chinook_sales_by_month",
+  "source_file": "Exploring Chinook Dataset.sas",
+  "source_blob_sha": "5b9ec163814f32c4027a6452611402ba4792a273",
+  "source_commit": "39c967ce4a038607b1955dcca80cc1b32474d645",
+  "notes": "The 'company sales per month' PROC SQL query (year/month CASE mapping + sum(Total)) against the classic Chinook invoices table; original read chinook.Invoices from a libname pointed at a local OneDrive path, here a 12-row sample with the same InvoiceId/CustomerId/InvoiceDate/Total schema is built inline with DATALINES."
+}

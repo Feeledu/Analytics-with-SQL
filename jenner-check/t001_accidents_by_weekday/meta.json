@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_accidents_by_weekday",
+  "source_file": "Eda Brazil.sas",
+  "source_blob_sha": "1de2d397c5dbbc959112b2f6065b68f48bcd5841",
+  "source_commit": "39c967ce4a038607b1955dcca80cc1b32474d645",
+  "notes": "PROC SQL accident-frequency-by-weekday/month/most-serious-day queries against accidents_2017; original imported the CSV from a hardcoded local Windows path, here the same-shaped 20-row sample is built inline with DATALINES."
+}

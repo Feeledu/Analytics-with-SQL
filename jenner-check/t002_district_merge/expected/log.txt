@@ -1,0 +1,46 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA accidents_2017
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote accidents_2017 (7 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA deaths
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote deaths (7 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: 7 row(s) updated in accidents_2017.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 7 row(s) updated in accidents_2017.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 7 row(s) updated in accidents_2017.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 7 row(s) updated in accidents_2017.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 7 row(s) updated in accidents_2017.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 7 row(s) updated in accidents_2017.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
