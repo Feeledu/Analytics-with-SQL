@@ -1,0 +1,7 @@
+District_Name   Gender_ratio
+--------------  ------------
+Ciutat Vella    1.1173184358
+Eixample        1.6759776536
+Horta-Guinardo  0.6284916201
+Sant Marti      1.2569832402
+Sants-Montjuic  0.8379888268

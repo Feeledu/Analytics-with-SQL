@@ -1,0 +1,9 @@
+DistrictName     District_Name    victims  deaths
+---------------  ---------------  -------  ------
+Sarrià-Sant Ge   Sarrià-Sant Ge         5       2
+Horta-Guinardo   Horta-Guinardo         3       1
+Sant Andreu      Sant Andreu            2       1
+Ciutat Vella     Ciutat Vella           7       3
+Sant Marti       Sant Marti             4       2
+Sants-Montjuic   Sants-Montjuic         6       2
+Eixample         Eixample               9       4

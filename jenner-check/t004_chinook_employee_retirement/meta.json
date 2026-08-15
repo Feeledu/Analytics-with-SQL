@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_chinook_employee_retirement",
+  "source_file": "Exploring Chinook Dataset.sas",
+  "source_blob_sha": "5b9ec163814f32c4027a6452611402ba4792a273",
+  "source_commit": "39c967ce4a038607b1955dcca80cc1b32474d645",
+  "notes": "The employee age/retirement queries (yrdif(BirthDate, Today()) as Age, count of employees over 60) against the classic Chinook employees table; original read chinook.employees from the same OneDrive-hosted libname, here an 8-row sample with the same EmployeeID/FirstName/LastName/BirthDate/HireDate/Title schema is built inline with DATALINES."
+}

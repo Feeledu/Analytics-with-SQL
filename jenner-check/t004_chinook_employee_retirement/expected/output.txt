@@ -1,0 +1,13 @@
+EmployeeID  FirstName  LastName            Age  Corporate_years
+----------  ---------  --------  -------------  ---------------
+         4  Margaret   Park       78.904109589    23.2849315068
+         2  Nancy      Edwards   67.6849315068    24.2904109589
+         1  Andrew     Adams     64.4876712329     24.002739726
+         5  Steve      Johnson   61.4520547945    22.8273972603
+         8  Laura      Callahan  58.5973201587    22.4470469347
+         7  Robert     King      56.2136986301    22.6164458418
+         6  Michael    Mitchell  53.1232876712    22.8273972603
+         3  Jane       Peacock   52.9616438356    24.3726027397
+count(*)
+--------
+       4

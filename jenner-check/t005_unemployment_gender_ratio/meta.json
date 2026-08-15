@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_unemployment_gender_ratio",
+  "source_file": "Eda Brazil.sas",
+  "source_blob_sha": "1de2d397c5dbbc959112b2f6065b68f48bcd5841",
+  "source_commit": "39c967ce4a038607b1955dcca80cc1b32474d645",
+  "notes": "The male/female unemployment ratio-by-district PROC SQL query (two correlated subqueries joined and divided); original imported unemployment.csv from a hardcoded local Windows path, here a 10-row sample with the same District_Name/Neighborhood_Name/Neighborhood_Code/Gender/Number/Year schema is built inline with DATALINES."
+}

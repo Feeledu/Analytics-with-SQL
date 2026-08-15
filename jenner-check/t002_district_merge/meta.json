@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_district_merge",
+  "source_file": "Eda Brazil.sas",
+  "source_blob_sha": "1de2d397c5dbbc959112b2f6065b68f48bcd5841",
+  "source_commit": "39c967ce4a038607b1955dcca80cc1b32474d645",
+  "notes": "The district-name cleanup (PROC SQL UPDATE fixing truncated/misspelled DistrictName values) followed by the full outer join of accidents_2017 to deaths; original imported both CSVs from hardcoded local Windows paths, here small inline samples carry the same misspellings so the fix-then-join logic runs unmodified."
+}

@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-08-15T06:28:03Z",
+  "_captured_run_id": "r_3ce8d00201524070b32824ea2f56b1ce",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote accidents_2017 (20 rows, 8 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
